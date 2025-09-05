@@ -1,1 +1,2 @@
-![OWI-Lab logo](https://www.owi-lab.be/themes/custom/owi/img/logo_no_powered.png)
+| <img width="441" height="1"> Torque 2026 | <img width="441" height="1"> Mujtaba _et al._| ![VUB OWI-Lab logo](https://github.com/user-attachments/assets/799e027e-0fd9-4367-9ce3-7f5e5725878b) |
+|---|---|---|
