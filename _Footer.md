@@ -1,0 +1,1 @@
+![OWI-Lab logo](https://www.owi-lab.be/themes/custom/owi/img/logo_no_powered.png)
